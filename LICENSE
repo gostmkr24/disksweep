@@ -1,0 +1,28 @@
+DiskSweep Freeware License 1.0
+=============================
+
+Copyright (c) 2026 DiskSweep authors.
+
+1. GRANT. You may use DiskSweep free of charge for personal and commercial
+   purposes. The free version is fully functional within the limits described
+   in README.md (50 deletions per run, first 20 largest files).
+
+2. PRO FEATURES. Features marked as Pro (unlimited deletions, CSV export,
+   auto-select in every group) require a license key bound to the installation
+   ID. A key is personal and non-transferable.
+
+3. REDISTRIBUTION. You may redistribute the unmodified DiskSweep.exe together
+   with this license, provided no fee is charged for the software itself and
+   the Pro key is not included.
+
+4. SOURCE CODE. The source in this repository is published for transparency and
+   local building. You may read, modify and build it for your own use, but a
+   build distributed to third parties must remain subject to sections 1-3
+   (i.e. Pro features stay paid). Selling the software or a build of it
+   requires written permission.
+
+5. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+   FILES ARE MOVED TO THE RECYCLE BIN, BUT YOU REMAIN RESPONSIBLE FOR YOUR DATA.
+
+6. TELEMETRY. The software sends anonymous, non-personal event counters as
+   described in README.md. No file names, paths or contents are transmitted.
