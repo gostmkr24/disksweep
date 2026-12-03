@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DiskSweep — дубликаты и крупные файлы на диске</title>
+<style>
+:root{--b:#1f6feb;--ink:#12161c;--mut:#5b6674}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:26px}
+header img{width:56px;height:56px;border-radius:14px}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--mut);margin:0}
+.lead{font-size:18px;margin:22px 0}
+.btn{display:inline-block;background:var(--b);color:#fff;text-decoration:none;padding:13px 22px;
+border-radius:10px;font-weight:600}
+.btn.ghost{background:#eef3fd;color:var(--b)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 8px}
+.shot{width:100%;border:1px solid #e3e8ef;border-radius:12px;margin:16px 0}
+h2{font-size:21px;margin:34px 0 10px}
+ul{padding-left:22px}li{margin:6px 0}
+.card{border:1px solid #e3e8ef;border-radius:12px;padding:18px 20px;margin:14px 0;background:#fafcff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+small,.mut{color:var(--mut)}
+code{background:#f1f4f9;padding:2px 6px;border-radius:5px;font-size:14px}
+footer{margin-top:40px;border-top:1px solid #e3e8ef;padding-top:16px;font-size:14px;color:var(--mut)}
+</style></head><body><div class="wrap">
+<header><img src="icon.png" alt=""><div>
+<h1>DiskSweep</h1><p class="sub">Windows 10/11 · без установки · бесплатно</p></div></header>
+<p class="lead">Находит копии одних и тех же файлов и самые тяжёлые файлы на диске.
+Показывает, сколько места вернётся. Удаляет в корзину — файлы можно восстановить.</p>
+<div class="row">
+<a class="btn" href="https://github.com/gostmkr24/disksweep/releases/latest/download/DiskSweep.exe">Скачать бесплатно</a>
+<a class="btn ghost" href="https://t.me/disksweep_ru_bot">Купить полную версию</a>
+</div>
+<small>Ключ — 199 ₽ разово, оплата в боте: Telegram Stars или USDT.</small>
+<img class="shot" src="shot-main.png" alt="Экран программы: группы дубликатов">
+<h2>Что делает</h2>
+<ul>
+<li>Сверяет файлы по содержимому (контрольные суммы), а не по имени — переименованные копии тоже находятся.</li>
+<li>Показывает крупнейшие файлы: обычно именно они и занимают место.</li>
+<li>Удаляет через корзину Windows. В каждой группе по умолчанию остаётся одна копия.</li>
+<li>Умеет выгрузить отчёт в CSV.</li>
+</ul>
+<h2>Бесплатно и полная версия</h2>
+<div class="two">
+<div class="card"><b>Бесплатно</b>
+<ul><li>Полное сканирование</li><li>Удаление до 50 файлов за запуск</li>
+<li>Первые 20 крупных файлов</li></ul></div>
+<div class="card"><b>Полная версия — 199 ₽</b>
+<ul><li>Лимит снят</li><li>Экспорт CSV</li><li>Автовыбор копий во всех группах</li></ul></div>
+</div>
+<img class="shot" src="shot-lic.png" alt="Вкладка лицензии">
+<h2>Как это работает</h2>
+<p>Выбираете папку и минимальный размер — программа строит группы совпадений и список крупных
+файлов. Ключ привязан к <code>ID установки</code> на вкладке «Лицензия» и проверяется офлайн,
+интернет для работы программы не нужен.</p>
+<h2>Вопросы</h2>
+<p><b>Файлы не пропадут?</b> Удаление идёт в корзину, восстановить можно, пока она не очищена.</p>
+<p><b>Что уходит наружу?</b> Только счётчик «запустили / нажали оплату» и случайный ID.
+Ни имён, ни путей, ни содержимого файлов.</p>
+<p><b>Нужны права администратора?</b> Нет.</p>
+<footer>Версия 1.0.0 · Windows 10/11 x64 · бот и поддержка:
+<a href="https://t.me/disksweep_ru_bot">@disksweep_ru_bot</a></footer>
+</div></body></html>
